@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Age Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container glass">
+    <h1>🎂 Smart Age Analyzer</h1>
+    <p id="clock" class="clock"></p>
+
+    <label for="birthdate">Select your Date of Birth:</label>
+    <input type="date" id="birthdate" />
+
+    <button onclick="calculateAge()">Calculate Age</button>
+
+    <div class="circle">
+      <svg>
+        <circle cx="80" cy="80" r="70"></circle>
+        <circle id="progress" cx="80" cy="80" r="70"></circle>
+      </svg>
+      <div class="age-text" id="age-text">0%</div>
+    </div>
+
+    <p id="result"></p>
+    <p id="next-birthday"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
